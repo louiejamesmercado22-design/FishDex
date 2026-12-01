@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "name": "FISHDEX – Fishing Community",
+  "short_name": "FISHDEX",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#061522",
+  "theme_color": "#071b2c",
+  "description": "Fishing community, fish collection and angler achievements",
+  "lang": "en-PH",
+  "icons": [{"src":"app-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
